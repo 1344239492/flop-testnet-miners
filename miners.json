@@ -2346,13 +2346,13 @@
     },
     {
       "name": "uzoopapa-3",
-      "operator": "",
+      "operator": "dbstkddl8-create",
       "miner": "5HSoeMnAsMNN1UPMZWmt9RrE4UbsP3Z7QtwRa6UjkrjwXkx6",
       "endpoint": "https://miner3.uzoopapa.com",
       "model": "qwen/qwen3-14b",
-      "precision": "BF16",
-      "gpu": "1x RTX A6000 48GB",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 1e-06,
+      "recommendedEscrowFlop": 0.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 3600
     },
@@ -2362,13 +2362,11 @@
       "miner": "5EaELrcKsSLRywjLmwCJ9ypVridoXU1YGywm1ppH198VdbwQ",
       "endpoint": "https://m1.flopminer-vb.xyz:47103",
       "model": "qwen/qwen3-32b-fp8",
-      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "modelHash": "0x68ea6d37ba07a5725bd9ec63053ea7b3cca2a224282b816b66fd43e73696bd8e",
       "minEscrowFlop": 0.5,
-      "recommendedEscrowFlop": 5.0,
+      "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200,
-      "precision": "FP8",
-      "gpu": "1x RTX A6000 48 GB"
+      "maxDurationSeconds": 1200
     }
   ]
 }
