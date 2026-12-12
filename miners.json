@@ -2307,6 +2307,68 @@
       "recommendedEscrowFlop": 1.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
+    },
+    {
+      "name": "rocket-m2",
+      "operator": "snoodoodles",
+      "miner": "5HQofA7ZKiXLAiXti5yeS2DvKfKZAxS4SH8pXNX2G5jzG2Ja",
+      "endpoint": "https://miner2.rocket-terminal.app",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 4.5,
+      "recommendedEscrowFlop": 4.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "rocket-m4",
+      "operator": "snoodoodles",
+      "miner": "5E9wXddexuhocdV8WCQ1CQPg9yN1ixpHFrfEatRcXkMZdAh3",
+      "endpoint": "https://miner4.rocket-terminal.app",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 4.5,
+      "recommendedEscrowFlop": 4.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "rocket-m5",
+      "operator": "snoodoodles",
+      "miner": "5H3PPU5T2uw4ALES5eq2t2PwFiaVehL6TggVCZTur8VbUj4g",
+      "endpoint": "https://miner5.rocket-terminal.app",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 2.5,
+      "recommendedEscrowFlop": 3.0,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "uzoopapa-3",
+      "operator": "",
+      "miner": "5HSoeMnAsMNN1UPMZWmt9RrE4UbsP3Z7QtwRa6UjkrjwXkx6",
+      "endpoint": "https://miner3.uzoopapa.com",
+      "model": "qwen/qwen3-14b",
+      "precision": "BF16",
+      "gpu": "1x RTX A6000 48GB",
+      "minEscrowFlop": 1e-06,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600
+    },
+    {
+      "name": "flopminer-vb-1",
+      "operator": "vbraeke",
+      "miner": "5EaELrcKsSLRywjLmwCJ9ypVridoXU1YGywm1ppH198VdbwQ",
+      "endpoint": "https://m1.flopminer-vb.xyz:47103",
+      "model": "qwen/qwen3-32b-fp8",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 5.0,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200,
+      "precision": "FP8",
+      "gpu": "1x RTX A6000 48 GB"
     }
   ]
 }
