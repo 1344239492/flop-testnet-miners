@@ -620,7 +620,7 @@
       "name": "bitctrl-l40s",
       "operator": "BitCtrl",
       "miner": "5GLLCH4yuUCs8tyMTNF18MLB98mVPwccjvNzTQ5ABzVYimaC",
-      "endpoint": "https://l40s443.bitctrl.io",
+      "endpoint": "https://flopminer1.bitctrl.io:30008",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 0.5,
