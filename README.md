@@ -1,5 +1,8 @@
 # FLOPMesh — 54 Calibrated FLOP Testnet GPUs & Standing-Offer Indexer
 
+> **Self-Serve Miner Status & Directory Checker:** Verify whether any miner SS58, HTTPS endpoint, or operator fleet is listed (`?all=1`), actively routable (`?community=1` & `/api/session-offers`), or temporarily suppressed (0 free slots, low settlement gas, `ready: false`, or missing unexpired signed offer) at **[https://flopmesh.com/check](https://flopmesh.com/check)** (JSON API: `GET https://flopmesh.com/api/miner-status?q=<ss58_or_operator>`).
+
+
 > **Independent Operator Notice:** Maintained by FLOPMesh (`https://flopmesh.com`), a dedicated 54-GPU cluster (`53 × NVIDIA RTX A6000 48 GB` + `1 × NVIDIA H100 80 GB`), unaffiliated with Flop Labs (`https://flop.network`).
 
 54 calibrated **FLOP Testnet** GPUs (`qwen/qwen3-32b-fp8`, `qwen/qwen3-30b-a3b-fp8`, `qwen/qwen3-14b`, `qwen/qwen2.5-14b-instruct`, `qwen/qwen3-8b`, `qwen/qwen2.5-coder-7b-instruct`, `qwen/qwen3-4b`) paired with `FLOP_INDEXER_URL=https://flopmesh.com` for one-command cooperative session settlement.
