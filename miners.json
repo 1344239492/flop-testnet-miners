@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-12T06:16:14Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 192,
+  "count": 203,
   "miners": [
     {
       "name": "m01",
@@ -741,8 +741,8 @@
       "operator": "WonDwo",
       "miner": "5GKwGCjrw1o4TuHgvcE76t7VfGukX1NfPh9oXJ97Jp26myG3",
       "endpoint": "https://snipe-02.trenddddd.com",
-      "model": "qwen/qwen3-8b",
-      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 1.0,
       "recommendedEscrowFlop": 2.5,
       "maxTurns": 1024,
@@ -1007,7 +1007,7 @@
       "endpoint": "https://div-03.trenddddd.com",
       "model": "qwen/qwen3-32b-fp8",
       "modelHash": "0x68ea6d37ba07a5725bd9ec63053ea7b3cca2a224282b816b66fd43e73696bd8e",
-      "minEscrowFlop": 0.5,
+      "minEscrowFlop": 1.0,
       "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
@@ -1019,7 +1019,7 @@
       "endpoint": "https://snipe-03.trenddddd.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 0.5,
+      "minEscrowFlop": 1.0,
       "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
@@ -1031,7 +1031,7 @@
       "endpoint": "https://ctn-p01.trenddddd.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 0.5,
+      "minEscrowFlop": 1.0,
       "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
@@ -1043,7 +1043,7 @@
       "endpoint": "https://ctn-div02.trenddddd.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 0.5,
+      "minEscrowFlop": 1.0,
       "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
@@ -1055,7 +1055,7 @@
       "endpoint": "https://ctn-q4b.trenddddd.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 0.5,
+      "minEscrowFlop": 1.0,
       "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
@@ -1115,7 +1115,7 @@
       "endpoint": "https://ctn-n08.trenddddd.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 0.5,
+      "minEscrowFlop": 1.0,
       "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
@@ -2365,6 +2365,78 @@
       "modelHash": "0x68ea6d37ba07a5725bd9ec63053ea7b3cca2a224282b816b66fd43e73696bd8e",
       "minEscrowFlop": 0.5,
       "recommendedEscrowFlop": 1.0,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "ada-01",
+      "operator": "WonDwo",
+      "miner": "5DFXhphe81gqaorybS3iKA4VTVLFqBJvrs8QeGK52NXfm9JQ",
+      "endpoint": "https://ada-01.trenddddd.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1.0,
+      "recommendedEscrowFlop": 2.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "ada-02",
+      "operator": "WonDwo",
+      "miner": "5GeVBuys6RPFED34XjiF2brn4aE6Rphnxu6PVm5N25zysdWh",
+      "endpoint": "https://ada-02.trenddddd.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1.0,
+      "recommendedEscrowFlop": 2.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "neuf-05",
+      "operator": "WonDwo",
+      "miner": "5EF4pVjyGAxeKqQNs4Ht6JqsvkRtrafpejdYvT3ozZ33U9et",
+      "endpoint": "https://neuf-05.trenddddd.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1.0,
+      "recommendedEscrowFlop": 2.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "neuf-08",
+      "operator": "WonDwo",
+      "miner": "5DP5wLj8K98AshnV1ZGxdB6UhyNSWyh9evpxcWrqKHfEbTLN",
+      "endpoint": "https://neuf-08.trenddddd.com",
+      "model": "qwen/qwen3-32b-fp8",
+      "modelHash": "0x68ea6d37ba07a5725bd9ec63053ea7b3cca2a224282b816b66fd43e73696bd8e",
+      "minEscrowFlop": 1.0,
+      "recommendedEscrowFlop": 2.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "neuf-09",
+      "operator": "WonDwo",
+      "miner": "5CRsyUfBYa3UciiGEMSSKxkNfvSHRktzwY66MefmZqxFxVDb",
+      "endpoint": "https://neuf-09.trenddddd.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1.0,
+      "recommendedEscrowFlop": 2.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "neuf-14",
+      "operator": "WonDwo",
+      "miner": "5GH3tcnJda81PCyktJExMAKezGFBZBuLFAWUJb236Cng9m26",
+      "endpoint": "https://neuf-14.trenddddd.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1.0,
+      "recommendedEscrowFlop": 2.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     }
