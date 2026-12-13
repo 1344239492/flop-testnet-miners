@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-13T02:45:01Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 206,
+  "count": 208,
   "miners": [
     {
       "name": "m01",
@@ -530,7 +530,7 @@
       "minEscrowFlop": 0.5,
       "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
-      "maxDurationSeconds": 3600
+      "maxDurationSeconds": 2400
     },
     {
       "name": "dasrio-cascade-l4",
@@ -1127,9 +1127,9 @@
       "endpoint": "https://149-36-1-154.nip.io",
       "model": "qwen/qwen3-1.7b",
       "modelHash": "0x263622e42364eb7f21c7442027822c67cb37bb424232eff0803a0e9394e7d087",
-      "minEscrowFlop": 0.5,
-      "recommendedEscrowFlop": 1.0,
-      "maxTurns": 1024,
+      "minEscrowFlop": 0.4,
+      "recommendedEscrowFlop": 0.5,
+      "maxTurns": 128,
       "maxDurationSeconds": 1200
     },
     {
@@ -2475,6 +2475,33 @@
       "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
+    },
+    {
+      "name": "rocket-m1",
+      "operator": "snoodoodles",
+      "miner": "5GWVTtsgByNAZtDGbZwbeVGXujFnGEEoxCNVdFRFVQ8ifos6",
+      "endpoint": "https://miner1.rocket-terminal.app",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 4.5,
+      "recommendedEscrowFlop": 4.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "andystranger-21",
+      "operator": "andystranger-miner",
+      "miner": "5EJDfAMPNhnZdcZ1Y9tZ4fP7EZuQirVg5DE34nEz2BKQB8Q2",
+      "endpoint": "https://miner21.45-77-106-224.sslip.io",
+      "model": "qwen/qwen3-4b",
+      "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
+      "minEscrowFlop": 1.0,
+      "recommendedEscrowFlop": 1.0,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
     }
-  ]
+  ],
+  "updated": "2026-12-13T03:51:56Z",
+  "self_serve_status_checker": "https://flopmesh.com/check",
+  "self_serve_status_api": "https://flopmesh.com/api/miner-status?q=<miner_ss58_or_operator>"
 }
