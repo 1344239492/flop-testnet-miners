@@ -1,8 +1,8 @@
 {
   "network": "testnet",
-  "updated_at": "2026-12-12T06:16:14Z",
+  "updated_at": "2026-12-13T02:45:01Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 203,
+  "count": 206,
   "miners": [
     {
       "name": "m01",
@@ -2437,6 +2437,42 @@
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 1.0,
       "recommendedEscrowFlop": 2.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "flopturnriver-18",
+      "operator": "FlopTurnRiver",
+      "miner": "5EbokHetKFCdTLDwzfPjvDDgy5VVfAnMPyk3T5G547fx9kSy",
+      "endpoint": "https://miner18.flopturnriver.dev",
+      "model": "qwen/qwen3-32b-fp8",
+      "modelHash": "0x68ea6d37ba07a5725bd9ec63053ea7b3cca2a224282b816b66fd43e73696bd8e",
+      "minEscrowFlop": 1.0,
+      "recommendedEscrowFlop": 1.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600
+    },
+    {
+      "name": "tora-rig15",
+      "operator": "tora-fleet",
+      "miner": "5CahU7CJPd4FdZpmzDgAGQ9M21vMGWMuZCnLahyLfS9H6pjA",
+      "endpoint": "https://flop15.tora-ai.jp",
+      "model": "qwen/qwen3-4b",
+      "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
+      "minEscrowFlop": 5.0,
+      "recommendedEscrowFlop": 5.0,
+      "maxTurns": 32,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "yapitam",
+      "operator": "elifyvz5",
+      "miner": "5DvTHAxg5UHfuBYzwGJpSGR56KpuXbLEJvZJf2GH6BYM1sgB",
+      "endpoint": "https://miner.yapitam.com",
+      "model": "qwen/qwen3-4b",
+      "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     }
