@@ -1,8 +1,8 @@
 {
   "network": "testnet",
-  "updated_at": "2026-12-13T02:45:01Z",
+  "updated_at": "2026-12-14T09:53:47Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 229,
+  "count": 242,
   "miners": [
     {
       "name": "m01",
@@ -422,7 +422,8 @@
       "minEscrowFlop": 0.5,
       "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200
+      "maxDurationSeconds": 1200,
+      "offerOnly": false
     },
     {
       "name": "gridnode-m2",
@@ -434,7 +435,8 @@
       "minEscrowFlop": 0.5,
       "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200
+      "maxDurationSeconds": 1200,
+      "offerOnly": false
     },
     {
       "name": "gridnode-m3",
@@ -470,7 +472,8 @@
       "minEscrowFlop": 0.5,
       "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200
+      "maxDurationSeconds": 1200,
+      "offerOnly": false
     },
     {
       "name": "gridnode-m7",
@@ -1341,24 +1344,24 @@
       "operator": "flopminer",
       "miner": "5Di4U8NFwHajaY1bJs9m2hwGQDtPxp46DjTomfWL2xEux852",
       "endpoint": "https://flopminer.bid",
-      "model": "qwen/qwen3-14b",
-      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 1.8,
-      "recommendedEscrowFlop": 2.0,
+      "model": "qwen/qwen3-8b",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
+      "minEscrowFlop": 1.0,
+      "recommendedEscrowFlop": 4.5,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200
+      "maxDurationSeconds": 1800
     },
     {
       "name": "flopminer-02",
       "operator": "flopminer",
       "miner": "5CdHhy95gY2Nh3YcFkirAVrasK8kzZxStfPRZ3AtebXksE7D",
       "endpoint": "https://m2.flopminer.bid",
-      "model": "qwen/qwen3-14b",
-      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 1.1,
-      "recommendedEscrowFlop": 1.5,
+      "model": "qwen/qwen3-8b",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
+      "minEscrowFlop": 50.0,
+      "recommendedEscrowFlop": 52.0,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200
+      "maxDurationSeconds": 1800
     },
     {
       "name": "tayadesu-m9",
@@ -2789,6 +2792,120 @@
       "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
+    },
+    {
+      "name": "Dragon-Ada6000",
+      "operator": "bluedragon-AIdev",
+      "miner": "5ENuXwE36co8jQKRyhpbtAtSvmsYgvAATpUfPFi2b7Puo4GL",
+      "endpoint": "https://dragon-ada6000.dragonforfloproject.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.1,
+      "recommendedEscrowFlop": 1.0,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "gridnode-m5",
+      "operator": "gridnode-ops",
+      "miner": "5HVPc7Co8fifPukR8afQSKQFb76NKbSWV8fR7zXw6oJVjKfP",
+      "endpoint": "https://m5.gridnode-ops.net",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200,
+      "offerOnly": false
+    },
+    {
+      "name": "gridnode-m8",
+      "operator": "gridnode-ops",
+      "miner": "5DvHsRQETHU176MNtA6RbULUiBiRannPiy3V3wXsG4iRG57w",
+      "endpoint": "https://m8.gridnode-ops.net",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200,
+      "offerOnly": false
+    },
+    {
+      "name": "gridnode-m11",
+      "operator": "gridnode-ops",
+      "miner": "5CrPuWviRPJADT42wcRCHxnkvSUQShSbE1P5nfB6ZUYHSsKp",
+      "endpoint": "https://m11.gridnode-ops.net",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200,
+      "offerOnly": false
+    },
+    {
+      "name": "gridnode-m12",
+      "operator": "gridnode-ops",
+      "miner": "5CG6j9c7AZMwZTJ6dCmP2cBBEqtEwCL9eF5EwdFa9tmQp16N",
+      "endpoint": "https://m12.gridnode-ops.net",
+      "model": "qwen/qwen3-4b",
+      "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200,
+      "offerOnly": false
+    },
+    {
+      "name": "blindsquirrel-1",
+      "operator": "blindsquirrelai",
+      "miner": "5DPHRxEjZATYdNWQmgzWxfriEnJq1wxxDqoi71aXCmgN4boV",
+      "endpoint": "https://miner1.blindsquirrel.ai",
+      "model": "qwen/qwen3-8b",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
+      "minEscrowFlop": 2.7,
+      "recommendedEscrowFlop": 4.6,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "blindsquirrel-2",
+      "operator": "blindsquirrelai",
+      "miner": "5GKJR2qAWXmDYn9qWaBFjtFoTWx95ATUCyXLizP7s5XHFigU",
+      "endpoint": "https://miner2.blindsquirrel.ai",
+      "model": "qwen/qwen3-8b",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
+      "minEscrowFlop": 2.7,
+      "recommendedEscrowFlop": 4.6,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "blindsquirrel-3",
+      "operator": "blindsquirrelai",
+      "miner": "5CV8UhhwpTE9C5QBzqaq1LtarRL7xPeVPcsXiwPRL5hEMth3",
+      "endpoint": "https://miner3.blindsquirrel.ai",
+      "model": "qwen/qwen3-8b",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
+      "minEscrowFlop": 2.7,
+      "recommendedEscrowFlop": 4.6,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "jonathan-flop-03",
+      "operator": "jonathang8-stack",
+      "miner": "5DeXPBkovJZE3cPFf4JgTHpfvGwYgWMVZ9SpbDTFdmH5LFcu",
+      "endpoint": "https://jonathan-flop-03.b3iq.org",
+      "model": "qwen/qwen3-32b-fp8",
+      "modelHash": "0x68ea6d37ba07a5725bd9ec63053ea7b3cca2a224282b816b66fd43e73696bd8e",
+      "minEscrowFlop": 1.0,
+      "recommendedEscrowFlop": 2.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600,
+      "offerOnly": true,
+      "requireFreshOffer": true
     }
   ],
   "updated": "2026-12-13T16:06:36Z",
