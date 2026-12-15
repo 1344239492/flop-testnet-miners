@@ -696,11 +696,11 @@
       "operator": "r2d2-flop",
       "miner": "5Df7LQWwJXjCsDvMaKtQ47fpTFbsiVjo1CvX7XFzvisgS55c",
       "endpoint": "https://miner1.r2d2-flop.com",
-      "model": "qwen/qwen3-32b-fp8",
-      "modelHash": "0x68ea6d37ba07a5725bd9ec63053ea7b3cca2a224282b816b66fd43e73696bd8e",
-      "minEscrowFlop": 0.5,
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 2e-08,
       "recommendedEscrowFlop": 1.5,
-      "maxTurns": 1024,
+      "maxTurns": 64,
       "maxDurationSeconds": 3600
     },
     {
@@ -710,9 +710,9 @@
       "endpoint": "https://miner2.r2d2-flop.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 0.5,
+      "minEscrowFlop": 2e-08,
       "recommendedEscrowFlop": 1.5,
-      "maxTurns": 1024,
+      "maxTurns": 64,
       "maxDurationSeconds": 3600
     },
     {
@@ -720,11 +720,11 @@
       "operator": "r2d2-flop",
       "miner": "5D2NGSkTwrDobJHBusty95Tst9BvV6AE5tqGgBAvvAtH6QQx",
       "endpoint": "https://miner3.r2d2-flop.com",
-      "model": "qwen/qwen3-32b-fp8",
-      "modelHash": "0x68ea6d37ba07a5725bd9ec63053ea7b3cca2a224282b816b66fd43e73696bd8e",
-      "minEscrowFlop": 0.5,
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 2e-08,
       "recommendedEscrowFlop": 1.5,
-      "maxTurns": 1024,
+      "maxTurns": 64,
       "maxDurationSeconds": 3600
     },
     {
@@ -734,7 +734,7 @@
       "endpoint": "https://miner4.r2d2-flop.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 0.5,
+      "minEscrowFlop": 2e-08,
       "recommendedEscrowFlop": 1.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 3600
