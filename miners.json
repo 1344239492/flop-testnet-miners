@@ -1319,7 +1319,7 @@
       "name": "degenerd-h100-1",
       "operator": "Degenerd",
       "miner": "5DCWpAi9CTaT2QALiHiiyEzWQCcd9SzAfK8ExRBNXu4kEiV3",
-      "endpoint": "https://5-161-19-195.sslip.io",
+      "endpoint": "https://178-156-222-103.sslip.io",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 0.1,
