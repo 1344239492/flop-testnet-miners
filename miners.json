@@ -2982,7 +2982,19 @@
       "recommendedEscrowFlop": 1.25,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
-    }
+    },
+    {
+  "name": "floppy-a6000",
+  "operator": "rafavinc",
+  "miner": "5Do2jqXP6FdEztHRHxQ9ddrn9TvnGgDwpFHWKwoZjiiU6hia",
+  "endpoint": "https://209-137-198-186.sslip.io",
+  "model": "qwen/qwen3-14b",
+  "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+  "minEscrowFlop": 0.3941,
+  "recommendedEscrowFlop": 1,
+  "maxTurns": 1024,
+  "maxDurationSeconds": 1200
+}
   ],
   "updated": "2026-12-13T16:06:36Z",
   "self_serve_status_checker": "https://flopmesh.com/check",
