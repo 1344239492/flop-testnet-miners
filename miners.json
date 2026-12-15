@@ -1322,7 +1322,7 @@
       "endpoint": "https://178-156-222-103.sslip.io",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 0.1,
+      "minEscrowFlop": 1.25,
       "recommendedEscrowFlop": 0.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
@@ -1346,7 +1346,7 @@
       "endpoint": "https://flopminer.bid",
       "model": "qwen/qwen3-8b",
       "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
-      "minEscrowFlop": 1.0,
+      "minEscrowFlop": 0.3,
       "recommendedEscrowFlop": 4.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1800
@@ -1358,7 +1358,7 @@
       "endpoint": "https://m2.flopminer.bid",
       "model": "qwen/qwen3-8b",
       "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
-      "minEscrowFlop": 50.0,
+      "minEscrowFlop": 0.3,
       "recommendedEscrowFlop": 52.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 1800
@@ -2906,6 +2906,46 @@
       "maxDurationSeconds": 3600,
       "offerOnly": true,
       "requireFreshOffer": true
+    },
+    {
+      "name": "rocket-m6",
+      "operator": "snoodoodles",
+      "miner": "5FjyBgXk1dgcvrtYrLr2e7ZHb3tanPe5ET2drS4mC8Fuf5CM",
+      "endpoint": "https://miner6.rocket-terminal.app",
+      "model": "qwen/qwen3-14b",
+      "minEscrowFlop": 4.5
+    },
+    {
+      "name": "Megalodon-Ada6000",
+      "operator": "Megaloton",
+      "miner": "5EjffSHd5buH4BEp7JvaWixLF6BAW6nD11qBH4pXsecPaAUD",
+      "endpoint": "https://megalodon-ada6000.megalodon-888.com",
+      "model": "qwen/qwen3-14b",
+      "minEscrowFlop": 0.2
+    },
+    {
+      "name": "detailyang-m1",
+      "operator": "detailyang",
+      "miner": "5CXueLeZVPdmmMBzH5J8xEDxwzBRj2nAV8TggM1bFb1MvTXH",
+      "endpoint": "https://m1.detailyang.xyz",
+      "model": "qwen/qwen3-4b",
+      "minEscrowFlop": 3.5
+    },
+    {
+      "name": "0xhopa-07",
+      "operator": "0xhopa",
+      "miner": "5EHKhZidQg2CdC1RSoYPTAN7wqGWJFkZtgM3V6FqptSG8U7z",
+      "endpoint": "https://flopminer7.0xhopa.com",
+      "model": "qwen/qwen2.5-14b-instruct",
+      "minEscrowFlop": 1.0
+    },
+    {
+      "name": "nodatall-m5",
+      "operator": "nodatall",
+      "miner": "5CLUSb8eg3WsSmqBcLTwC7YmRpWJWfgQH9cRoa67DSLSvHUo",
+      "endpoint": "https://zmhie4nucoobrkxqpurzen4kuq.srv.us",
+      "model": "qwen/qwen3-1.7b",
+      "minEscrowFlop": 0.01
     }
   ],
   "updated": "2026-12-13T16:06:36Z",
