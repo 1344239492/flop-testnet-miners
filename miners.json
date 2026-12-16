@@ -251,8 +251,8 @@
       "endpoint": "https://p1.babcoq-nodes.net",
       "model": "qwen/qwen3-8b",
       "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
-      "minEscrowFlop": 3,
-      "recommendedEscrowFlop": 3,
+      "minEscrowFlop": 0.94,
+      "recommendedEscrowFlop": 4.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -359,8 +359,8 @@
       "endpoint": "https://p2.babcoq-nodes.net",
       "model": "qwen/qwen3-8b",
       "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
-      "minEscrowFlop": 3,
-      "recommendedEscrowFlop": 3,
+      "minEscrowFlop": 0.78,
+      "recommendedEscrowFlop": 4.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -371,7 +371,7 @@
       "endpoint": "https://p3.babcoq-nodes.net",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 4.5,
+      "minEscrowFlop": 0.94,
       "recommendedEscrowFlop": 4.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
@@ -938,8 +938,8 @@
       "endpoint": "https://p4.84-32-55-119.sslip.io",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 6.5,
-      "recommendedEscrowFlop": 6.5,
+      "minEscrowFlop": 0.98,
+      "recommendedEscrowFlop": 4.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -2978,8 +2978,8 @@
       "endpoint": "https://p6.88-216-68-121.sslip.io",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 5,
-      "recommendedEscrowFlop": 5,
+      "minEscrowFlop": 0.68,
+      "recommendedEscrowFlop": 4.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -2990,8 +2990,8 @@
       "endpoint": "https://p8.88-216-68-121.sslip.io",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 5.5,
-      "recommendedEscrowFlop": 5.5,
+      "minEscrowFlop": 0.48,
+      "recommendedEscrowFlop": 4.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -3002,8 +3002,8 @@
       "endpoint": "https://p9.88-216-68-121.sslip.io",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 6,
-      "recommendedEscrowFlop": 6,
+      "minEscrowFlop": 0.84,
+      "recommendedEscrowFlop": 4.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     }
