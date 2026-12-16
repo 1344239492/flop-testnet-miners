@@ -2982,6 +2982,18 @@
       "recommendedEscrowFlop": 1.25,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
+    },
+    {
+      "name": "miner-5hnbvs",
+      "operator": "bitotpyrc-bot",
+      "miner": "5HNbvS6bjLNz71XrHYH5dJSTtDLczCU3rF4gFJ8DYx8nyUZq",
+      "endpoint": "https://miner.flop-miner.org",
+      "model": "qwen/qwen3-8b",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
+      "minEscrowFlop": 0.05,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600
     }
   ],
   "updated": "2026-12-13T16:06:36Z",
