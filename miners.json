@@ -1064,6 +1064,30 @@
       "maxDurationSeconds": 1200
     },
     {
+      "name": "thefmdev-gpu23",
+      "operator": "thefmdev",
+      "miner": "5EPiMUaFdXn3Uo8M4cetPtJaN8DLAtka86WXJTu5khqys4Rp",
+      "endpoint": "https://flop-mining-23.thefmdev.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "thefmdev-gpu24",
+      "operator": "thefmdev",
+      "miner": "5DZQanzoiu2LZHGxSZYZvMaSrd3Hp4WxsxAJAez1pTuPYUBC",
+      "endpoint": "https://flop-mining-24.thefmdev.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
       "name": "div-03",
       "operator": "WonDwo",
       "miner": "5EHjAPuByAhF3aFybRAhUa6KmUjDKc6RiUjfxGVwkySYV3xx",
