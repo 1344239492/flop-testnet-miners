@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-14T09:53:47Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 252,
+  "count": 250,
   "miners": [
     {
       "name": "m01",
@@ -2980,30 +2980,6 @@
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 1.25,
       "recommendedEscrowFlop": 1.25,
-      "maxTurns": 1024,
-      "maxDurationSeconds": 1200
-    },
-    {
-      "name": "ctn-x02",
-      "operator": "WonDwo",
-      "miner": "5Ec1GckGnuWEh8fjJBTSTAfKvYcc4cs9GQZxzF4Bfu6yjnoY",
-      "endpoint": "https://ctn-x02.trenddddd.com",
-      "model": "qwen/qwen3-14b",
-      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 1,
-      "recommendedEscrowFlop": 1,
-      "maxTurns": 1024,
-      "maxDurationSeconds": 1200
-    },
-    {
-      "name": "ctn-x03",
-      "operator": "WonDwo",
-      "miner": "5HH3cyMZGzCo5ktxeC26wZdcFT94BtvwAiLaBuDoyuCYygHD",
-      "endpoint": "https://ctn-x03.trenddddd.com",
-      "model": "qwen/qwen3-14b",
-      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 1,
-      "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     }
