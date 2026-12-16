@@ -2974,7 +2974,7 @@
     {
       "name": "ju1",
       "operator": "AMCONSEIL",
-      "miner": "5H8ZE1zQfGAa8eejQwVXx7nVP3LAK7AKuCTu1h3A6oF5cPCE",
+      "miner": "5Ey8Noy35PmsbaKCiqqkYcfR3PdA9uzkLQnT8Tg6vdPJQaa9",
       "endpoint": "https://ju1.5-am.fr",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
