@@ -251,8 +251,8 @@
       "endpoint": "https://p1.babcoq-nodes.net",
       "model": "qwen/qwen3-8b",
       "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
-      "minEscrowFlop": 5,
-      "recommendedEscrowFlop": 5,
+      "minEscrowFlop": 3,
+      "recommendedEscrowFlop": 3,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -359,8 +359,8 @@
       "endpoint": "https://p2.babcoq-nodes.net",
       "model": "qwen/qwen3-8b",
       "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
-      "minEscrowFlop": 5,
-      "recommendedEscrowFlop": 5,
+      "minEscrowFlop": 3,
+      "recommendedEscrowFlop": 3,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -371,8 +371,8 @@
       "endpoint": "https://p3.babcoq-nodes.net",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 6.5,
-      "recommendedEscrowFlop": 6.5,
+      "minEscrowFlop": 4.5,
+      "recommendedEscrowFlop": 4.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -2564,18 +2564,6 @@
       "maxDurationSeconds": 1200
     },
     {
-      "name": "babcoq-p5-a5000-4b",
-      "operator": "villenavesebastien-sys",
-      "miner": "5EUWFU2NF1Z89GPFMMt7NJxxz987BD8mLcjFkf6cBSX56FD8",
-      "endpoint": "https://p5.84-32-53-95.sslip.io",
-      "model": "qwen/qwen3-4b",
-      "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
-      "minEscrowFlop": 3.5,
-      "recommendedEscrowFlop": 5,
-      "maxTurns": 1024,
-      "maxDurationSeconds": 1200
-    },
-    {
       "name": "andystranger-26",
       "operator": "andystranger-miner",
       "miner": "5EhjSzVRxKhhLtp8Txa24DhmPpFajNDsdQVW7LNoKn7iRAM8",
@@ -2980,6 +2968,42 @@
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 1.25,
       "recommendedEscrowFlop": 1.25,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "babcoq-p6-l40s",
+      "operator": "villenavesebastien-sys",
+      "miner": "5CV1gbp616atvPENAtA3cYovPxZFmRzZDXsZZ4vG139NTYKk",
+      "endpoint": "https://p6.88-216-68-121.sslip.io",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 5,
+      "recommendedEscrowFlop": 5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "babcoq-p8-6000ada",
+      "operator": "villenavesebastien-sys",
+      "miner": "5Fq2sgiYsRBEWkeCR4EtqNEPhd8qKxHTPejaEbYdKTAFwdAZ",
+      "endpoint": "https://p8.88-216-68-121.sslip.io",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 5.5,
+      "recommendedEscrowFlop": 5.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "babcoq-p9-6000ada",
+      "operator": "villenavesebastien-sys",
+      "miner": "5G4K5MGgUuLsyyZfwvyhhkUsuMtZGpnJHZR8dvfUbg9fSjo6",
+      "endpoint": "https://p9.88-216-68-121.sslip.io",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 6,
+      "recommendedEscrowFlop": 6,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     }
