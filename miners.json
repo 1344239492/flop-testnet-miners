@@ -908,18 +908,6 @@
       "maxDurationSeconds": 1200
     },
     {
-      "name": "thefmdev-gpu8",
-      "operator": "thefmdev",
-      "miner": "5F9TXJdJA3Syci1XFcUnQUK3QhKpTsLbctmHZ34xqyQ67uYe",
-      "endpoint": "https://flop-mining-8.thefmdev.com",
-      "model": "qwen/qwen3-32b-fp8",
-      "modelHash": "0x68ea6d37ba07a5725bd9ec63053ea7b3cca2a224282b816b66fd43e73696bd8e",
-      "minEscrowFlop": 0.5,
-      "recommendedEscrowFlop": 1,
-      "maxTurns": 1024,
-      "maxDurationSeconds": 1200
-    },
-    {
       "name": "cbnyforger-l40s",
       "operator": "cbnyforger",
       "miner": "5HdZMcYNjHkwkLCc38yBA9DvjbMALgFF5q3hFXy9dZ33FDCF",
