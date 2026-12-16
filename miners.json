@@ -2944,6 +2944,18 @@
       "minEscrowFlop": 3.5
     },
     {
+      "name": "detailyang-m2",
+      "operator": "detailyang",
+      "miner": "5F1kh31FCqaGzT8jC1F1hBCctMukdH8Wp4j78jgNrZqvsH8B",
+      "endpoint": "https://m2.detailyang.xyz",
+      "model": "qwen/qwen3-4b",
+      "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
+      "minEscrowFlop": 3.5,
+      "recommendedEscrowFlop": 3.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
       "name": "0xhopa-07",
       "operator": "0xhopa",
       "miner": "5EHKhZidQg2CdC1RSoYPTAN7wqGWJFkZtgM3V6FqptSG8U7z",
