@@ -1208,6 +1208,18 @@
       "maxDurationSeconds": 1200
     },
     {
+      "name": "ahijo1106-02",
+      "operator": "ahijo1106",
+      "miner": "5FyQxzcS49hP7NsNPBwDbtoVM6A29igSLYHHSUzgSUEfq3b3",
+      "endpoint": "https://static.155.134.168.204.clients.your-server.de",
+      "model": "qwen/qwen3-8b",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
+      "minEscrowFlop": 2.2,
+      "recommendedEscrowFlop": 3.0,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
       "name": "tora-rig14",
       "operator": "tora-fleet",
       "miner": "5E2f4EEMjEEFBRkPyjGwcGoHjhGYuyYN2LqSWTe8fPsm7gkd",
