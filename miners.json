@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-14T09:53:47Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 271,
+  "count": 273,
   "miners": [
     {
       "name": "m01",
@@ -3242,9 +3242,33 @@
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
       "maxDurationSeconds": 3600
+    },
+    {
+      "name": "cbnyforger-l40s-2",
+      "operator": "cbnyforger",
+      "miner": "5GU8s51gJ2GqdzGZWjd8uzs6UG8Xk8sB3bYCYok8PqYk98rE",
+      "endpoint": "https://miner3.flopminer.xyz",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 8.5,
+      "recommendedEscrowFlop": 8.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "cbnyforger-l40s-3",
+      "operator": "cbnyforger",
+      "miner": "5CHxXZ9XEEX5foEaqrsiyj7dRbqQNPqU1dS7h5XtV2nnusjG",
+      "endpoint": "https://miner4.flopminer.xyz",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 8.5,
+      "recommendedEscrowFlop": 8.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
     }
   ],
-  "updated": "2026-12-17T14:54:16.554Z",
+  "updated": "2026-12-17T14:54:17.019Z",
   "self_serve_status_checker": "https://flopmesh.com/check",
   "self_serve_status_api": "https://flopmesh.com/api/miner-status?q=<miner_ss58_or_operator>"
 }
