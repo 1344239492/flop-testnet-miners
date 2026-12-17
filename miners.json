@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-14T09:53:47Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 257,
+  "count": 258,
   "miners": [
     {
       "name": "m01",
@@ -3073,9 +3073,21 @@
       "maxDurationSeconds": 3600,
       "offerOnly": true,
       "requireFreshOffer": true
+    },
+    {
+      "name": "unz-m1",
+      "operator": "jcvc36",
+      "miner": "5FYg8pX5sHtY8qiTGFuMihtfTZ4tGchREVd36uhby72RXdB2",
+      "endpoint": "https://m1.unzcoding.online",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 4.131,
+      "recommendedEscrowFlop": 4.131,
+      "maxTurns": 1024,
+      "maxDurationSeconds": "1800"
     }
   ],
-  "updated": "2026-12-17T14:54:12.162Z",
+  "updated": "2026-12-17T14:54:12.632Z",
   "self_serve_status_checker": "https://flopmesh.com/check",
   "self_serve_status_api": "https://flopmesh.com/api/miner-status?q=<miner_ss58_or_operator>"
 }
