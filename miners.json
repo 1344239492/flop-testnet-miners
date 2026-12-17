@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-14T09:53:47Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 295,
+  "count": 296,
   "miners": [
     {
       "name": "m01",
@@ -3530,9 +3530,21 @@
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
+    },
+    {
+      "name": "blindsquirrel-4",
+      "operator": "blindsquirrelai",
+      "miner": "5GpTgUTbTHmvRY47SaPDrHx68vfj1YFExTe1n8gagisdehyd",
+      "endpoint": "https://miner4.blindsquirrel.ai",
+      "model": "qwen/qwen3-8b",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
+      "minEscrowFlop": 3.4229,
+      "recommendedEscrowFlop": 3.4229,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 3600
     }
   ],
-  "updated": "2026-12-17T14:54:24.599Z",
+  "updated": "2026-12-17T14:54:24.929Z",
   "self_serve_status_checker": "https://flopmesh.com/check",
   "self_serve_status_api": "https://flopmesh.com/api/miner-status?q=<miner_ss58_or_operator>"
 }
