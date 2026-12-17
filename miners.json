@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-14T09:53:47Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 294,
+  "count": 295,
   "miners": [
     {
       "name": "m01",
@@ -3518,9 +3518,21 @@
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
+    },
+    {
+      "name": "gintoki",
+      "operator": "gintoki27",
+      "miner": "5FAKFH4kAEqX6SApFdfGLm9fdV61qKg41Z2nLJ2gMvHJ1ifH",
+      "endpoint": "https://miner.gintoki.site",
+      "model": "qwen/qwen3-8b",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8c236557c30ddfaba55",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
     }
   ],
-  "updated": "2026-12-17T14:54:24.248Z",
+  "updated": "2026-12-17T14:54:24.599Z",
   "self_serve_status_checker": "https://flopmesh.com/check",
   "self_serve_status_api": "https://flopmesh.com/api/miner-status?q=<miner_ss58_or_operator>"
 }
