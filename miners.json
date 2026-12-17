@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-14T09:53:47Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 296,
+  "count": 297,
   "miners": [
     {
       "name": "m01",
@@ -3542,9 +3542,21 @@
       "recommendedEscrowFlop": 3.4229,
       "maxTurns": 1024,
       "maxDurationSeconds": 3600
+    },
+    {
+      "name": "hollandpark-01",
+      "operator": "hollandpark",
+      "miner": "5F6TpnMnU9tDNUj9pkhhrTpHi4SCsn77d7xra8nRs5QQszA4",
+      "endpoint": "https://185-216-22-108.sslip.io",
+      "model": "qwen/qwen3-8b",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
     }
   ],
-  "updated": "2026-12-17T14:54:24.929Z",
+  "updated": "2026-12-17T14:54:25.350Z",
   "self_serve_status_checker": "https://flopmesh.com/check",
   "self_serve_status_api": "https://flopmesh.com/api/miner-status?q=<miner_ss58_or_operator>"
 }
