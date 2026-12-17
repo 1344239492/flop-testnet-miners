@@ -645,7 +645,7 @@
     },
     {
       "name": "antju7",
-      "operator": "AMCONSEIL",
+      "operator": "ANTJU Inference",
       "miner": "5FWavfox25vqbXzdCbLXdbeP76r4mecwz1FG6JfdY4WRZuvJ",
       "endpoint": "https://antju7.5-am.fr",
       "model": "qwen/qwen3-32b-fp8",
@@ -657,7 +657,7 @@
     },
     {
       "name": "antju8",
-      "operator": "AMCONSEIL",
+      "operator": "ANTJU Inference",
       "miner": "5GuJqfgtHCUfX96cnqs1hXyiF4R7MEb1njjARJ6vuLtBw4tA",
       "endpoint": "https://antju8.5-am.fr",
       "model": "qwen/qwen3-32b-fp8",
@@ -2948,18 +2948,6 @@
       "maxDurationSeconds": 1200
     },
     {
-      "name": "ju1",
-      "operator": "AMCONSEIL",
-      "miner": "5H8ZE1zQfGAa8eejQwVXx7nVP3LAK7AKuCTu1h3A6oF5cPCE",
-      "endpoint": "https://ju1.5-am.fr",
-      "model": "qwen/qwen3-14b",
-      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 1.25,
-      "recommendedEscrowFlop": 1.25,
-      "maxTurns": 1024,
-      "maxDurationSeconds": 1200
-    },
-    {
       "name": "jonathan-flop-01",
       "operator": "jonathang8-stack",
       "miner": "5GdwqKze2AtvHEv28XxxSQijyKoiYiBaPTHgjwR9sL1ypUXq",
@@ -3182,9 +3170,21 @@
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
       "maxDurationSeconds": 3600
+    },
+    {
+      "name": "ju2",
+      "operator": "Gwada",
+      "miner": "5Ey8Noy35PmsbaKCiqqkYcfR3PdA9uzkLQnT8Tg6vdPJQaa9",
+      "endpoint": "https://ju1.5-am.fr",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1.25,
+      "recommendedEscrowFlop": 1.25,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
     }
   ],
-  "updated": "2026-12-17T14:54:15.706Z",
+  "updated": "2026-12-17T14:54:16.124Z",
   "self_serve_status_checker": "https://flopmesh.com/check",
   "self_serve_status_api": "https://flopmesh.com/api/miner-status?q=<miner_ss58_or_operator>"
 }
