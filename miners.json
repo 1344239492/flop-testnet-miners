@@ -645,7 +645,7 @@
     },
     {
       "name": "antju7",
-      "operator": "AMCONSEIL",
+      "operator": "ANTJU Inference",
       "miner": "5FWavfox25vqbXzdCbLXdbeP76r4mecwz1FG6JfdY4WRZuvJ",
       "endpoint": "https://antju7.5-am.fr",
       "model": "qwen/qwen3-32b-fp8",
@@ -657,7 +657,7 @@
     },
     {
       "name": "antju8",
-      "operator": "AMCONSEIL",
+      "operator": "ANTJU Inference",
       "miner": "5GuJqfgtHCUfX96cnqs1hXyiF4R7MEb1njjARJ6vuLtBw4tA",
       "endpoint": "https://antju8.5-am.fr",
       "model": "qwen/qwen3-32b-fp8",
@@ -2972,8 +2972,8 @@
       "maxDurationSeconds": 1200
     },
     {
-      "name": "ju1",
-      "operator": "AMCONSEIL",
+      "name": "ju2",
+      "operator": "Gwada",
       "miner": "5Ey8Noy35PmsbaKCiqqkYcfR3PdA9uzkLQnT8Tg6vdPJQaa9",
       "endpoint": "https://ju1.5-am.fr",
       "model": "qwen/qwen3-14b",
