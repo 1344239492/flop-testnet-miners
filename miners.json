@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-14T09:53:47Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 272,
+  "count": 273,
   "miners": [
     {
       "name": "m01",
@@ -3254,9 +3254,21 @@
       "recommendedEscrowFlop": 8.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
+    },
+    {
+      "name": "thefmdev-gpu21",
+      "operator": "thefmdev",
+      "miner": "5FstPs2GM5h4QhxLByPrspCzidCpPJ7LF97jahZXtFc2HDgN",
+      "endpoint": "https://flop-mining-21.thefmdev.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
     }
   ],
-  "updated": "2026-12-17T14:54:17.517Z",
+  "updated": "2026-12-17T14:54:17.991Z",
   "self_serve_status_checker": "https://flopmesh.com/check",
   "self_serve_status_api": "https://flopmesh.com/api/miner-status?q=<miner_ss58_or_operator>"
 }
