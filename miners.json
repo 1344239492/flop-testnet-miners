@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-14T09:53:47Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 264,
+  "count": 265,
   "miners": [
     {
       "name": "m01",
@@ -3158,9 +3158,21 @@
       "recommendedEscrowFlop": 4.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
+    },
+    {
+      "name": "detailyang-m2",
+      "operator": "detailyang",
+      "miner": "5F1kh31FCqaGzT8jC1F1hBCctMukdH8Wp4j78jgNrZqvsH8B",
+      "endpoint": "https://m2.detailyang.xyz",
+      "model": "qwen/qwen3-8b",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
+      "minEscrowFlop": 1.5,
+      "recommendedEscrowFlop": 1.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
     }
   ],
-  "updated": "2026-12-17T14:54:14.810Z",
+  "updated": "2026-12-17T14:54:15.227Z",
   "self_serve_status_checker": "https://flopmesh.com/check",
   "self_serve_status_api": "https://flopmesh.com/api/miner-status?q=<miner_ss58_or_operator>"
 }
