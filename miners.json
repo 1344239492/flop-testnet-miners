@@ -2611,8 +2611,18 @@
       "minEscrowFlop": 0.5,
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200
-    },
+      "maxDurationSeconds": 1200},
+          {
+      "name": "cmnodes-02",
+      "operator": "cmnodes",
+      "miner": "5HSv578aAgMBGNiJf6ooCPxXp7hopy5mhahXcuVo3Q3q5YRj",
+      "endpoint": "https://miner2.cmnodes.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200},
     {
       "name": "bitscale-m01",
       "operator": "Bitscale.vc",
