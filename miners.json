@@ -2414,7 +2414,7 @@
       "endpoint": "https://miner3.uzoopapa.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 1e-06,
+      "minEscrowFlop": 0.000001,
       "recommendedEscrowFlop": 0.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 3600
