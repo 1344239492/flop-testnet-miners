@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-14T09:53:47Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 242,
+  "count": 243,
   "miners": [
     {
       "name": "m01",
@@ -2980,6 +2980,18 @@
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 1.25,
       "recommendedEscrowFlop": 1.25,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "hollandpark-01",
+      "operator": "hollandpark",
+      "miner": "5F6TpnMnU9tDNUj9pkhhrTpHi4SCsn77d7xra8nRs5QQszA4",
+      "endpoint": "https://185-216-22-108.sslip.io",
+      "model": "qwen/qwen3-8b",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     }
