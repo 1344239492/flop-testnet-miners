@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-14T09:53:47Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 261,
+  "count": 262,
   "miners": [
     {
       "name": "m01",
@@ -3122,9 +3122,21 @@
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
+    },
+    {
+      "name": "ahijo1106-02",
+      "operator": "ahijo1106",
+      "miner": "5FyQxzcS49hP7NsNPBwDbtoVM6A29igSLYHHSUzgSUEfq3b3",
+      "endpoint": "https://static.155.134.168.204.clients.your-server.de",
+      "model": "qwen/qwen3-8b",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
+      "minEscrowFlop": 2.2,
+      "recommendedEscrowFlop": 3,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
     }
   ],
-  "updated": "2026-12-17T14:54:13.572Z",
+  "updated": "2026-12-17T14:54:14.014Z",
   "self_serve_status_checker": "https://flopmesh.com/check",
   "self_serve_status_api": "https://flopmesh.com/api/miner-status?q=<miner_ss58_or_operator>"
 }
