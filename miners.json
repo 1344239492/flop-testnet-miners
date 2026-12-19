@@ -275,8 +275,8 @@
       "endpoint": "https://aka.a9.xyz",
       "model": "qwen/qwen3-4b",
       "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
-      "minEscrowFlop": 5.01,
-      "recommendedEscrowFlop": 6,
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 0.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
