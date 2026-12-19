@@ -278,7 +278,7 @@
       "minEscrowFlop": 5.01,
       "recommendedEscrowFlop": 6,
       "maxTurns": 1024,
-      "maxDurationSeconds": 3600
+      "maxDurationSeconds": 1200
     },
     {
       "name": "aka-pro6000-96g",
